@@ -84,6 +84,7 @@ export const Login: React.FC = () => {
         options: {
           redirectTo: `${window.location.origin}/auth/callback`,
           skipBrowserRedirect: true,
+          queryParams: { prompt: 'select_account' },
         },
       });
 
